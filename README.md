@@ -1,6 +1,6 @@
 # 个人主页
 
-廖钟恺（Zhongkai Liao）的个人主页，单文件静态页面，通过 GitHub Pages 部署。
+Zhongkai Liao 的个人主页，单文件静态页面，通过 GitHub Pages 部署。
 
 - 板块：Now、Selected Work、Writing、Stack、Honors
 - 明暗主题切换，无构建步骤，无外部框架
